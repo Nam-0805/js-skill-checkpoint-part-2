@@ -9,4 +9,11 @@ const techcoolPeople = [
   { name: "Eve", age: 19 },
 ];
 
-// เริ่มเขียนโค้ดตรงนี้
+
+const allPeople = [...techupPeople, ...techcoolPeople];
+
+function sortPeople(people) {
+  return people.filter(person => person.age < 20);
+}
+
+console.log(sortPeople(allPeople));

@@ -6,4 +6,11 @@ const students = [
   { name: "Eve", score: 91 },
 ];
 
-// เริ่มเขียนโค้ดตรงนี้
+function getPassedStudents(students) {
+  return students
+  .filter(student => student.score > 50)
+  .map(student => student.score + (student.score*0.1))
+  .reduce((acc, curr) => acc + curr, 0);
+}
+
+console.log(`Total score is ${getPassedStudents(students)}`);
